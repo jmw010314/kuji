@@ -29,7 +29,13 @@ function save(){
   catch{alert('이 브라우저에서 진행 상황을 저장할 수 없어요.')}
 }
 function face(i){
-  if(!state.ticketPhoto)return `<div class="face printed"><span class="num">${String(i+1).padStart(2,"0")}</span></div>`
+  if(!state.ticketPhoto)return `<div class="face printed">
+    <svg viewBox="0 0 218 100" aria-hidden="true">
+      <path d="M12 29L34 7H184L206 29V71L184 93H34L12 71Z" fill="none" stroke="white" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/>
+    </svg>
+    <div class="ticketBrand"><span>🩷</span><b>니니쿠지</b><span>🩷</span></div>
+    <i class="code"></i><span class="tab">→</span>
+  </div>`
   return `<div class="face custom"><img class="paperPhoto" src="${state.ticketPhoto}" alt="" draggable="false"><svg viewBox="0 0 178 100"><path d="M9 31L30 7H148L169 31V69L148 93H30L9 69Z" fill="none" stroke="#ffefc5" opacity=".78" stroke-dasharray="3 2"/></svg><i class="code"></i><span class="num">${String(i+1).padStart(2,'0')}</span><span class="tab">→</span></div>`
 }
 function inside(k){

@@ -30,16 +30,18 @@ async function init(){
     req.onsuccess=()=>resolve(req.result.reverse())
     req.onerror=()=>reject(req.error)
   })
+  const defaultTitle='야스다 유나 쿠지'
   if(fresh && !boards.length){
     let old
     try{old=JSON.parse(localStorage.getItem('kuji-club-v1'))}catch{}
     const settings=old?.settings||defaults
-    const sample={id:1,title:'별빛 우주 쿠지',settings,deck:old?.deck||shuffle(settings.counts),
+    const sample={id:1,title:defaultTitle,settings,deck:old?.deck||shuffle(settings.counts),
       opened:old?.opened||[],photos:[],items:[...catalog.slice(0,settings.counts.length),bonus].map(p=>p[2])}
     await storeBoard(sample)
     boards.push(sample)
   }
   for(const b of boards){
+    if(b.id===1)b.title=defaultTitle
     try{b.opened=JSON.parse(localStorage.getItem('opened-'+b.id))||b.opened}catch{}
   }
   $('#admin').onclick=()=>edit()

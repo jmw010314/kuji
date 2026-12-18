@@ -97,11 +97,14 @@ footer small{display:block;color:#bdb2d2;margin-top:5px}
 .previewBonus b{color:#ffb456}
 .finalTicket .art img{max-height:23dvh}
 .finalTicket .previewBonus img{width:64px;height:64px;object-fit:contain}
-/* Use only the third ticket in the approved design sheet. */
 .ticket{aspect-ratio:2.18}
-.face.printed,.face.custom{box-shadow:none;border:1.25cqw solid #ffa344;background-color:#ffa344}
+.face.custom{box-shadow:none;border:1.25cqw solid #ffa344;background-color:#ffa344}
 .face.printed:before,.face.custom:before{display:none}
-.face.printed{background-image:url("ticket-designs.png");background-size:111.3% 383%;background-position:50% 96.2%;background-repeat:no-repeat}
+.face.printed{background:linear-gradient(120deg,#ffad40,#ff7418 48%,#ff500b)}
+.ticketBrand{position:absolute;inset:0 0 9%;display:flex;align-items:center;justify-content:center;gap:2cqw;color:white;line-height:1;white-space:nowrap}
+.ticketBrand b{font:italic 1000 12cqw/1 "Apple SD Gothic Neo",sans-serif;letter-spacing:-.7cqw;-webkit-text-stroke:.32cqw white;text-shadow:0 .75cqw #b84216}
+.ticketBrand span{font:normal 8cqw/1 "Apple Color Emoji","Segoe UI Emoji",sans-serif;filter:drop-shadow(0 .4cqw .2cqw #a7302566)}
+.printed .code{top:68%;width:29%;left:35.5%;height:13%;border-width:.95cqw;border-radius:.45cqw}
 .face .num{right:0;bottom:0;color:#fff;background:#332643;font-size:6.5cqw;line-height:1.35;min-width:13%;text-align:center;border-radius:1.8cqw 0 0}
 .paperPhoto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;pointer-events:none}
 .custom .code{top:81%;left:39%;width:22%;height:13%;border-width:.85cqw}
