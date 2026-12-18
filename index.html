@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>니니쿠지</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="logo"><i aria-hidden="true">🩷</i>니니<span>쿠지</span><i aria-hidden="true">🩷</i></div>
+<nav><button id="audio" aria-label="효과음"></button><button id="admin" aria-label="관리자 설정" title="관리자 설정"><svg viewBox="0 0 24 24"><path d="M3 6h5m4 0h9M3 18h9m4 0h5M3 12h11m4 0h3"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="18" r="2"/><circle cx="16" cy="12" r="2"/></svg><span>관리자 설정</span></button></nav></header>
+<main id="home"><section class="top"><h1>내 쿠지 판</h1><span id="number"></span></section><div id="cards"></div></main>
+<main id="editor" hidden></main>
+<main id="play" hidden>
+<section class="top"><h1>쿠지 보드</h1><span class="count">남은 복권 <strong></strong> / <span id="total"></span></span><button id="back">← 목록</button></section>
+<button id="replay" hidden>★ 라스트원 다시 보기</button>
+<div class="frame"><div id="board"></div></div>
+<section class="bottom"><h2>남은 경품</h2><div id="grades"></div></section>
+</main>
+<dialog id="popup"><div id="content"></div></dialog>
+<script src="paper.js"></script>
+<script src="audio.js"></script>
+<script src="app.js"></script>
+<script src="library.js"></script>
+</html>
